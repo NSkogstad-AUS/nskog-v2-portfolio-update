@@ -1,0 +1,19 @@
+.DS_Store
+.env
+.env.*
+
+# Node (optional tooling)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editors
+.idea/
+.vscode/
+
+# Build outputs (if you add a bundler later)
+dist/
+build/
+

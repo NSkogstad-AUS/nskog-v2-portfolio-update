@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Nicolai Skogstad — Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio website featuring projects, experience, and contact information."
+    />
+
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <nav class="nav" aria-label="Primary">
+        <a class="nav__brand" href="#top" aria-label="Home">
+          <span class="nav__mark" aria-hidden="true">NS</span>
+          <span class="nav__name">Nicolai Skogstad</span>
+        </a>
+        <ul class="nav__links">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow">Software Engineer</p>
+            <h1>Building thoughtful products with clean, practical code.</h1>
+            <p class="lede">
+              I design and ship user-focused web experiences. This starter is intentionally
+              lightweight—no framework required.
+            </p>
+            <div class="hero__cta">
+              <a class="button" href="#projects">View projects</a>
+              <a class="button button--ghost" href="#contact">Get in touch</a>
+            </div>
+            <ul class="hero__meta" aria-label="Links">
+              <li>
+                <a href="https://github.com/" rel="noreferrer noopener" target="_blank"
+                  >GitHub</a
+                >
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/" rel="noreferrer noopener" target="_blank"
+                  >LinkedIn</a
+                >
+              </li>
+              <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+            </ul>
+          </div>
+          <div class="hero__media" aria-hidden="true">
+            <img
+              class="avatar"
+              src="./assets/img/avatar-placeholder.svg"
+              alt=""
+              width="320"
+              height="320"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section__header">
+            <h2 id="projects-title">Projects</h2>
+            <p class="muted">A few highlights. Replace these with your real work.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card__body">
+                <h3>Project One</h3>
+                <p>
+                  Brief description of what you built and the impact. Mention tech and
+                  constraints.
+                </p>
+                <ul class="tags" aria-label="Tech stack">
+                  <li>TypeScript</li>
+                  <li>React</li>
+                  <li>Node.js</li>
+                </ul>
+              </div>
+              <div class="card__links">
+                <a href="#" rel="noreferrer noopener" target="_blank">Live</a>
+                <a href="#" rel="noreferrer noopener" target="_blank">Code</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__body">
+                <h3>Project Two</h3>
+                <p>
+                  Another project with a crisp problem statement and what you learned
+                  shipping it.
+                </p>
+                <ul class="tags" aria-label="Tech stack">
+                  <li>Next.js</li>
+                  <li>Postgres</li>
+                  <li>CI/CD</li>
+                </ul>
+              </div>
+              <div class="card__links">
+                <a href="#" rel="noreferrer noopener" target="_blank">Case study</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__body">
+                <h3>Project Three</h3>
+                <p>
+                  A smaller tool, open-source library, or experiment. Keep it simple and
+                  specific.
+                </p>
+                <ul class="tags" aria-label="Tech stack">
+                  <li>CSS</li>
+                  <li>Web APIs</li>
+                  <li>Performance</li>
+                </ul>
+              </div>
+              <div class="card__links">
+                <a href="#" rel="noreferrer noopener" target="_blank">Read more</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="container">
+          <div class="section__header">
+            <h2 id="about-title">About</h2>
+            <p class="muted">
+              A short bio. Keep it friendly and concrete: what you do, what you care about, and
+              what you’re looking for.
+            </p>
+          </div>
+
+          <div class="prose">
+            <p>
+              I’m a software engineer focused on building reliable, accessible, and fast web
+              experiences. I enjoy collaborating with designers and product teams to ship
+              thoughtful features and maintainable systems.
+            </p>
+            <p>
+              Recent interests: design systems, performance, developer experience, and building
+              clean APIs.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="section__header">
+            <h2 id="contact-title">Contact</h2>
+            <p class="muted">The easiest way to reach me is email.</p>
+          </div>
+
+          <div class="contact">
+            <div class="contact__card">
+              <h3>Say hello</h3>
+              <p>
+                Email:
+                <a href="mailto:hello@example.com">hello@example.com</a>
+              </p>
+              <p class="muted">
+                You can also add a contact form later if you want to handle messages.
+              </p>
+            </div>
+
+            <div class="contact__card">
+              <h3>Location</h3>
+              <p>United States (Remote-friendly)</p>
+              <p class="muted">Update this to your city/timezone as needed.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__inner">
+        <p>
+          © <span id="year">2026</span> Nicolai Skogstad. Built with HTML, CSS, and a tiny bit of
+          JS.
+        </p>
+        <a class="to-top" href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <script src="./assets/js/main.js" defer></script>
+  </body>
+</html>
+
